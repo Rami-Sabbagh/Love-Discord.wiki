@@ -15,21 +15,13 @@
 
 ## REST V6
 
-### Users:
+### Auditlog:
 
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
-| getCurrentUser | Yes | No | No | 2/21/2018 |
-| getUser | Yes | No | No | 2/21/2018 |
-| modifyCurrentUser | Yes | No | No | 2/21/2018 |
-| getCurrentUserGuilds | Yes | No | No | 2/21/2018 |
-| leaveGuilds | Yes | No | No | 2/21/2018 |
-| getUserDMs | Yes | No | No | 2/21/2018 |
-| createDM | Yes | No | No | 2/21/2018 |
-| createGroupDM | Yes | No | No | 2/21/2018 |
-| getUserConnections | Yes | No | No | 2/21/2018 |
+| getGuildAuditLog | No | No | No | - |
 
-### Chunnels:
+### Channels:
 
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
@@ -59,6 +51,7 @@
 | groupDMRemoveRecipient | No | No | No | - |
 
 ### Emoji:
+
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
 | listGuildEmojis | No | No | No | - |
@@ -68,23 +61,41 @@
 | deleteGuildEmoji | No | No | No | - |
 
 ### Guilds:
+
 None
 
 ### Invites:
+
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
 | getInvite | No | No | No | - |
 | deleteInvite | No | No | No | - |
 | acceptInvite | No | No | No | - |
 
-|  | Yes | No | No | 2/21/2018 |
-|  | No | No | No | - |
-| | No | - | - | - |
+### Users:
+
+| Function  | Supported | Args Verification | Rate Limit | Supported Since |
+| :--- | :---: | :---: | :---: | ---: |
+| getCurrentUser | Yes | No | No | 2/21/2018 |
+| getUser | Yes | No | No | 2/21/2018 |
+| modifyCurrentUser | Yes | No | No | 2/21/2018 |
+| getCurrentUserGuilds | Yes | No | No | 2/21/2018 |
+| leaveGuilds | Yes | No | No | 2/21/2018 |
+| getUserDMs | Yes | No | No | 2/21/2018 |
+| createDM | Yes | No | No | 2/21/2018 |
+| createGroupDM | Yes | No | No | 2/21/2018 |
+| getUserConnections | Yes | No | No | 2/21/2018 |
 
 ### Voice:
+
+| Function  | Supported | Args Verification | Rate Limit | Supported Since |
+| :--- | :---: | :---: | :---: | ---: |
 | listVoiceRegions | No | No | No | - |
 
 ### Webhooks:
+
+| Function  | Supported | Args Verification | Rate Limit | Supported Since |
+| :--- | :---: | :---: | :---: | ---: |
 | createWebhook | No | No | No | - |
 | getChannelWebhooks | No | No | No | - |
 | getGuildWebhooks | No | No | No | - |
