@@ -1,5 +1,7 @@
 
-| Gateway V6 | Supported | Args Verification | Rate Limit | Supported Since |
+## GATEWAY V6
+
+| Function | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
 | JSON Payload | Yes | No | - | 2/21/2018 |
 | ZLib Compression | No | - | - | - |
@@ -10,3 +12,16 @@
 | Receive Events | Yes | - | - | 2/21/2018 |
 | Client HeartBeat | Yes | No | - | 2/21/2018 |
 | Gateway HeartBeat | No | - | - | - |
+
+## REST V6
+
+### User
+
+| Function  | Supported | Args Verification | Rate Limit | Supported Since |
+| :--- | :---: | :---: | :---: | ---: |
+| | No | - | - | - |
+| | No | - | - | - |
+| | No | - | - | - |
+| | No | - | - | - |
+| | No | - | - | - |
+v
