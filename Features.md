@@ -19,9 +19,11 @@
 
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
+| getCurrentUser | No | - | - | - |
+|  | Yes | No | No | 2/21/2018 |
+|  | Yes | No | No | 2/21/2018 |
+|  | Yes | No | No | 2/21/2018 |
+|  | Yes | No | No | 2/21/2018 |
+|  | Yes | No | No | 2/21/2018 |
+|  | Yes | No | No | 2/21/2018 |
 | | No | - | - | - |
-| | No | - | - | - |
-| | No | - | - | - |
-| | No | - | - | - |
-| | No | - | - | - |
-v
