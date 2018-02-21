@@ -15,15 +15,23 @@
 
 ## REST V6
 
-### User
+### Users
 
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
-| getCurrentUser | No | - | - | - |
-|  | Yes | No | No | 2/21/2018 |
-|  | Yes | No | No | 2/21/2018 |
-|  | Yes | No | No | 2/21/2018 |
-|  | Yes | No | No | 2/21/2018 |
-|  | Yes | No | No | 2/21/2018 |
+| getCurrentUser | Yes | No | No | 2/21/2018 |
+| getUser | Yes | No | No | 2/21/2018 |
+| modifyCurrentUser | Yes | No | No | 2/21/2018 |
+| getCurrentUserGuilds | Yes | No | No | 2/21/2018 |
+| leaveGuilds | Yes | No | No | 2/21/2018 |
+| getUserDMs | Yes | No | No | 2/21/2018 |
+| createDM | Yes | No | No | 2/21/2018 |
+| createGroupDM | Yes | No | No | 2/21/2018 |
+| getUserConnections | Yes | No | No | 2/21/2018 |
+
+### Chunnels
+
+| Function  | Supported | Args Verification | Rate Limit | Supported Since |
+| :--- | :---: | :---: | :---: | ---: |
 |  | Yes | No | No | 2/21/2018 |
 | | No | - | - | - |
