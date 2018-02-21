@@ -44,5 +44,18 @@
 | deleteUserReaction | Yes | No | No | 2/21/2018 |
 | getReactions | Yes | No | No | 2/21/2018 |
 | deleteAllReactions | Yes | No | No | 2/21/2018 |
+| editMessage | No | No | No | - |
+| deleteMessage | No | No | No | - |
+| bulkDeleteMessages | No | No | No | - |
+| editChannelPermissions | No | No | No | - |
+| getChannelInvites | No | No | No | - |
+| createChannelInvite | No | No | No | - |
+| deleteChannelPermission | No | No | No | - |
+| triggerTypingIndicator | No | No | No | - |
+| getPinnedMessages | No | No | No | - |
+| addPinnedChannelMessage | No | No | No | - |
+| deletePinnedChannelMessage | No | No | No | - |
+| groupDMAddRecipient | No | No | No | - |
+| groupDMRemoveRecipient | No | No | No | - |
 |  | Yes | No | No | 2/21/2018 |
 | | No | - | - | - |
