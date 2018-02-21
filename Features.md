@@ -59,19 +59,41 @@
 | groupDMRemoveRecipient | No | No | No | - |
 
 ### Emoji:
-None
+| Function  | Supported | Args Verification | Rate Limit | Supported Since |
+| :--- | :---: | :---: | :---: | ---: |
+| listGuildEmojis | No | No | No | - |
+| getGuildEmoji | No | No | No | - |
+| createGuildEmoji | No | No | No | - |
+| modifyGuildEmoji | No | No | No | - |
+| deleteGuildEmoji | No | No | No | - |
 
 ### Guilds:
 None
 
 ### Invites:
+| Function  | Supported | Args Verification | Rate Limit | Supported Since |
+| :--- | :---: | :---: | :---: | ---: |
+| getInvite | No | No | No | - |
+| deleteInvite | No | No | No | - |
+| acceptInvite | No | No | No | - |
 
 |  | Yes | No | No | 2/21/2018 |
 |  | No | No | No | - |
 | | No | - | - | - |
 
 ### Voice:
-None
+| listVoiceRegions | No | No | No | - |
 
 ### Webhooks:
-None
+| createWebhook | No | No | No | - |
+| getChannelWebhooks | No | No | No | - |
+| getGuildWebhooks | No | No | No | - |
+| getWebhook | No | No | No | - |
+| getWebhookWithToken | No | No | No | - |
+| modifyWebhook | No | No | No | - |
+| modifyWebhookWithToken | No | No | No | - |
+| deleteWebhook | No | No | No | - |
+| deleteWebhookWithToken | No | No | No | - |
+| executeWebhook | No | No | No | - |
+| executeSlackCompatibleWebhook | No | No | No | - |
+| executeGithubCompatibleWebhook | No | No | No | - |
