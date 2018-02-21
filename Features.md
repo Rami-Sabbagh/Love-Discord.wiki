@@ -43,7 +43,7 @@
 | getChannelInvites | No | No | No | - |
 | createChannelInvite | No | No | No | - |
 | deleteChannelPermission | No | No | No | - |
-| triggerTypingIndicator | No | No | No | - |
+| triggerTypingIndicator | Yes | No | No | 2/21/2018 |
 | getPinnedMessages | No | No | No | - |
 | addPinnedChannelMessage | No | No | No | - |
 | deletePinnedChannelMessage | No | No | No | - |
