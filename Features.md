@@ -33,5 +33,16 @@
 
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
+| getChannel | Yes | No | No | 2/21/2018 |
+| modifyChannel | Yes | No | No | 2/21/2018 |
+| deleteChannel | Yes | No | No | 2/21/2018 |
+| getChannelMessages | Yes | No | No | 2/21/2018 |
+| getChannelMessage | Yes | No | No | 2/21/2018 |
+| createMessage | 50% | No | No | 2/21/2018 |
+| createReaction | Yes | No | No | 2/21/2018 |
+| deleteOwnReaction | Yes | No | No | 2/21/2018 |
+| deleteUserReaction | Yes | No | No | 2/21/2018 |
+| getReactions | Yes | No | No | 2/21/2018 |
+| deleteAllReactions | Yes | No | No | 2/21/2018 |
 |  | Yes | No | No | 2/21/2018 |
 | | No | - | - | - |
