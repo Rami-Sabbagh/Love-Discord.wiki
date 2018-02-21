@@ -1,7 +1,7 @@
 
 ## GATEWAY V6
 
-| Function | Supported | Args Verification | Rate Limit | Supported Since |
+| Feature | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
 | JSON Payload | Yes | No | - | 2/21/2018 |
 | ZLib Compression | No | - | - | - |
@@ -15,7 +15,7 @@
 
 ## REST V6
 
-### Users
+### Users:
 
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
@@ -29,7 +29,7 @@
 | createGroupDM | Yes | No | No | 2/21/2018 |
 | getUserConnections | Yes | No | No | 2/21/2018 |
 
-### Chunnels
+### Chunnels:
 
 | Function  | Supported | Args Verification | Rate Limit | Supported Since |
 | :--- | :---: | :---: | :---: | ---: |
@@ -57,5 +57,21 @@
 | deletePinnedChannelMessage | No | No | No | - |
 | groupDMAddRecipient | No | No | No | - |
 | groupDMRemoveRecipient | No | No | No | - |
+
+### Emoji:
+None
+
+### Guilds:
+None
+
+### Invites:
+
 |  | Yes | No | No | 2/21/2018 |
+|  | No | No | No | - |
 | | No | - | - | - |
+
+### Voice:
+None
+
+### Webhooks:
+None
