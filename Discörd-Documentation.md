@@ -1,6 +1,12 @@
-> This wiki page is still under work and may not be complete!
+> This wiki page is still under work and may not be up to date!
 
 ## Fields
+
+### Third-Party Libraries
+
+- `discord.websocket` A modified version of the `lua-websockets` library.
+- `discord.json` A json library.
+- `discord.class` The `middleclass` library for object-oriented Lua programming.
 
 ### Internal Fields
 
